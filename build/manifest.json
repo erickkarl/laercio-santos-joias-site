@@ -1,0 +1,84 @@
+{
+  "node_modules/@fontsource-variable/cormorant/files/cormorant-cyrillic-ext-wght-italic.woff2": {
+    "file": "assets/cormorant-cyrillic-ext-wght-italic-C5biRwSG.woff2",
+    "src": "node_modules/@fontsource-variable/cormorant/files/cormorant-cyrillic-ext-wght-italic.woff2"
+  },
+  "node_modules/@fontsource-variable/cormorant/files/cormorant-cyrillic-ext-wght-normal.woff2": {
+    "file": "assets/cormorant-cyrillic-ext-wght-normal-Bbszbot-.woff2",
+    "src": "node_modules/@fontsource-variable/cormorant/files/cormorant-cyrillic-ext-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/cormorant/files/cormorant-cyrillic-wght-italic.woff2": {
+    "file": "assets/cormorant-cyrillic-wght-italic-C6Ut3NuG.woff2",
+    "src": "node_modules/@fontsource-variable/cormorant/files/cormorant-cyrillic-wght-italic.woff2"
+  },
+  "node_modules/@fontsource-variable/cormorant/files/cormorant-cyrillic-wght-normal.woff2": {
+    "file": "assets/cormorant-cyrillic-wght-normal-C1_dtFTU.woff2",
+    "src": "node_modules/@fontsource-variable/cormorant/files/cormorant-cyrillic-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/cormorant/files/cormorant-latin-ext-wght-italic.woff2": {
+    "file": "assets/cormorant-latin-ext-wght-italic-BGlHoNQB.woff2",
+    "src": "node_modules/@fontsource-variable/cormorant/files/cormorant-latin-ext-wght-italic.woff2"
+  },
+  "node_modules/@fontsource-variable/cormorant/files/cormorant-latin-ext-wght-normal.woff2": {
+    "file": "assets/cormorant-latin-ext-wght-normal-Bzx46pNl.woff2",
+    "src": "node_modules/@fontsource-variable/cormorant/files/cormorant-latin-ext-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/cormorant/files/cormorant-latin-wght-italic.woff2": {
+    "file": "assets/cormorant-latin-wght-italic-BMf3v8-7.woff2",
+    "src": "node_modules/@fontsource-variable/cormorant/files/cormorant-latin-wght-italic.woff2"
+  },
+  "node_modules/@fontsource-variable/cormorant/files/cormorant-latin-wght-normal.woff2": {
+    "file": "assets/cormorant-latin-wght-normal-D7itQ8IL.woff2",
+    "src": "node_modules/@fontsource-variable/cormorant/files/cormorant-latin-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/cormorant/files/cormorant-vietnamese-wght-italic.woff2": {
+    "file": "assets/cormorant-vietnamese-wght-italic-hT8XndtS.woff2",
+    "src": "node_modules/@fontsource-variable/cormorant/files/cormorant-vietnamese-wght-italic.woff2"
+  },
+  "node_modules/@fontsource-variable/cormorant/files/cormorant-vietnamese-wght-normal.woff2": {
+    "file": "assets/cormorant-vietnamese-wght-normal-D6rXIIam.woff2",
+    "src": "node_modules/@fontsource-variable/cormorant/files/cormorant-vietnamese-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/jost/files/jost-cyrillic-wght-normal.woff2": {
+    "file": "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+    "src": "node_modules/@fontsource-variable/jost/files/jost-cyrillic-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/jost/files/jost-latin-ext-wght-normal.woff2": {
+    "file": "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+    "src": "node_modules/@fontsource-variable/jost/files/jost-latin-ext-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/jost/files/jost-latin-wght-normal.woff2": {
+    "file": "assets/jost-latin-wght-normal-ObQm3Zd1.woff2",
+    "src": "node_modules/@fontsource-variable/jost/files/jost-latin-wght-normal.woff2"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-BsxhjFym.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "assets": [
+      "assets/cormorant-cyrillic-ext-wght-normal-Bbszbot-.woff2",
+      "assets/cormorant-cyrillic-wght-normal-C1_dtFTU.woff2",
+      "assets/cormorant-vietnamese-wght-normal-D6rXIIam.woff2",
+      "assets/cormorant-latin-ext-wght-normal-Bzx46pNl.woff2",
+      "assets/cormorant-latin-wght-normal-D7itQ8IL.woff2",
+      "assets/cormorant-cyrillic-ext-wght-italic-C5biRwSG.woff2",
+      "assets/cormorant-cyrillic-wght-italic-C6Ut3NuG.woff2",
+      "assets/cormorant-vietnamese-wght-italic-hT8XndtS.woff2",
+      "assets/cormorant-latin-ext-wght-italic-BGlHoNQB.woff2",
+      "assets/cormorant-latin-wght-italic-BMf3v8-7.woff2",
+      "assets/jost-cyrillic-wght-normal-CjwCQKo9.woff2",
+      "assets/jost-latin-ext-wght-normal-BDUtSsKd.woff2",
+      "assets/jost-latin-wght-normal-ObQm3Zd1.woff2"
+    ]
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-DVE4ht-J.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  }
+}
